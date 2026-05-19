@@ -1,0 +1,7 @@
+# Arquivo com senha do banco - NUNCA enviar para o GitHub
+db.php
+
+# Arquivos de sistema
+.DS_Store
+*.log
+*.env
